@@ -23,6 +23,8 @@ This **scientific workshop** brings together French and international researcher
 
 ## Program
 
+Download the program as a [PDF](/assets/pdf/se4sec27-programme.pdf).
+
 | Time | Event / Presentation |
 | :--- | :--- |
 | <span style="color:DarkGreen">**09:30**</span> | <span style="color:DarkGreen">**Welcome and light breakfast**</span> |
