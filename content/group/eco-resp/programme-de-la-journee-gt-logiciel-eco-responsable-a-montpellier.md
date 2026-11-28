@@ -34,7 +34,7 @@ Vous trouverez ci-dessous le programme de la journée d’étude :
 
 EcoFLOC (H. Valera) : <https://drive.google.com/file/d/1U-KnN-ELtWB8kjZBzWtqY5-RpTqQvQmv/view>
 
-JoularJX (A. Noureddine) :<https://www.noureddine.org/media/pages/publications/1b8caf8a00-1732901426/noureddine-gtecoresp-26-11-2024.pdf>
+JoularJX (A. Noureddine) :<https://www.noureddine.org/media/pages/publications/93b7f4df93-1732901426/noureddine-gtecoresp-26-11-2024.pdf>
 
 ecoCode (O. Le Goaer) : pas de fichier
   
