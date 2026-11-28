@@ -10,7 +10,7 @@ categories:
 archives: ["2024-11"]
 ---
 
-Un rappel pour notre journée d'étude le 26 novembre 2024 à Montpellier au LIRMM.
+La journée d'étude du GT a lieu le 26 novembre 2024 à Montpellier au LIRMM.
 
 Vous trouverez ci-dessous le programme de la journée d’étude :  
 
