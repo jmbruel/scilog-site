@@ -10,38 +10,28 @@ categories:
 archives: ["2024-11"]
 ---
 
-Un rappel pour notre journée d'étude le 26 novembre 2024 à Montpellier au LIRMM.
+La journée d'étude du **GT Logiciel Eco-Responsable** s'est tenue le **26 novembre 2024** à **Montpellier**, au **LIRMM**.
 
-Vous trouverez ci-dessous le programme de la journée d’étude :  
+## Programme
 
+- **10:00 – 11:00 · Keynote** — **Florian Quèze** (Mozilla), *Firefox power profiling: a powerful visualization of web sustainability* · [présentation](https://docs.google.com/presentation/d/1Z16MW799WEdhMmscRX2bysyp8xfuBp1AlYCKWQt9kac/edit#slide=id.g17e349e19fc_0_403)
+- **11:00 – 11:30** — **Adel Noureddine** (UPPA), *Analyzing Software Energy Consumption* · [présentation](https://www.noureddine.org/media/pages/publications/93b7f4df93-1732901426/noureddine-gtecoresp-26-11-2024.pdf)
+- **11:40 – 12:10** — **Quentin Perez** (IRISA), *Software Frugality in an Accelerating World: An Empirical Study of GitHub Action CI Energy Consumption* · [présentation](https://drive.google.com/file/d/1Wfd6hYN7lpQ2JTVpznDCOcr1XZvK96-F/view)
 
-10:00 – 11:00 [Keynote] Florian Quèze (Mozilla), Firefox power profiling: a powerful visualization of web sustainability
+**Pause déjeuner**
 
-<https://docs.google.com/presentation/d/1Z16MW799WEdhMmscRX2bysyp8xfuBp1AlYCKWQt9kac/edit#slide=id.g17e349e19fc_0_403>
+- **14:00 – 14:30** — **Olivier Le Goaër** (UPPA), *Green Software: Tactics, Patterns & Smells* · [présentation](https://olegoaer.perso.univ-pau.fr/works/Green_Software_tactics_patterns_smells.pdf)
 
-11:00 – 11:30 Adel Noureddine (UPPA), Analyzing Software Energy Consumption
+**14:30 – 15:30 · Démonstrations**
 
-<https://www.noureddine.org/media/pages/publications/1b8caf8a00-1732901426/noureddine-gtecoresp-26-11-2024.pdf>
+- **EcoFLOC** (H. Valera) · [présentation](https://drive.google.com/file/d/1U-KnN-ELtWB8kjZBzWtqY5-RpTqQvQmv/view)
+- **JoularJX** (A. Noureddine) · [présentation](https://www.noureddine.org/media/pages/publications/93b7f4df93-1732901426/noureddine-gtecoresp-26-11-2024.pdf)
+- **ecoCode** (O. Le Goaër) · _pas de fichier_
 
-11:40 – 12:10 Quentin Perez (IRISA), Software Frugality in an Accelerating World: An Empirical Study of GitHub Action CI Energy Consumption
+**15:40 – 17:00 · Table ronde**
 
-<https://drive.google.com/file/d/1Wfd6hYN7lpQ2JTVpznDCOcr1XZvK96-F/view>
+- *REX enseignement Green IT* (N. Valles / A. Noureddine), avec le soutien du CMA Verdinum · [document](https://1drv.ms/b/s!ArOY0pJB7LNraz3-vxS22BXFEIU?e=xUQFB1)
 
-14:00 – 14:30 Olivier Le Goaër (UPPA), Green Software: Tactics, Patterns & Smells
+## Inscriptions
 
-<https://olegoaer.perso.univ-pau.fr/works/Green_Software_tactics_patterns_smells.pdf>
-
-14:30 – 15:30 Demo-time :
-
-EcoFLOC (H. Valera) :<https://drive.google.com/file/d/1U-KnN-ELtWB8kjZBzWtqY5-RpTqQvQmv/view>
-
-JoularJX (A. Noureddine) :<https://www.noureddine.org/media/pages/publications/1b8caf8a00-1732901426/noureddine-gtecoresp-26-11-2024.pdf>
-
-ecoCode (O. Le Goaer) : pas de fichier
-
-  
-15:40 - 17:00 Table ronde : REX enseignement Green IT (N. Valles/A. Noureddine) — avec le soutien du CMA Verdinum
-
-<https://1drv.ms/b/s!ArOY0pJB7LNraz3-vxS22BXFEIU?e=xUQFB1>  
-  
-La journée est gratuite, mais une inscription est souhaitable : <https://evento.renater.fr/survey/inscription-a-la-journee-du-gt-logiciel-eco-responsable-a-montpellier-gphfgtut>
+La journée est gratuite, mais une inscription est souhaitable : [formulaire d'inscription](https://evento.renater.fr/survey/inscription-a-la-la-journee-du-gt-logiciel-eco-responsable-a-montpellier-gphfgtut).
