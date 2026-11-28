@@ -12,10 +12,10 @@ archives: ["2026-11"]
 
 La journée d'étude du [GT Logiciel Eco-Responsable](/group/eco-resp/) se déroulera en présentiel le **4 février 2027** au Centre Inria de l'Université de Lille.
 
-## Programme
+### Programme
 
-A venir.
+*À venir.*
 
-## Inscriptions et matériel
+### Inscriptions et matériel
 
-A venir.
+*À venir.*

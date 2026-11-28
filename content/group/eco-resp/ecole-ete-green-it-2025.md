@@ -17,8 +17,11 @@ L'objectif de cette école d'été est d'inviter les meilleurs experts scientifi
 
 L'école invite des intervenants variés (enseignants-chercheurs, chercheurs et professionnels), reconnus dans le domaine du numérique responsable, de l'écoconception de systèmes électroniques au génie logiciel. Ces experts viennent d'instituts, associations et entreprises françaises et internationales.
 
-- Dates : du 23 au 27 juin 2025
-- Lieu : INSA Rennes, campus de Beaulieu, à Rennes
-- Public visé : doctorants et doctorantes, étudiants de master, enseignant-chercheurs, chercheurs et industriels
-- Langue d'enseignement : français
-- Site web officiel : https://ecolegreenit25.sciencesconf.org/
+### Informations clés
+
+- 📅 **Dates** : du 23 au 27 juin 2025
+- 📍 **Lieu** : INSA Rennes, campus de Beaulieu, à Rennes
+- 👥 **Public visé** : doctorants et doctorantes, étudiants de master, enseignant-chercheurs, chercheurs et industriels
+- 🇫🇷 **Langue d'enseignement** : français
+- 🌐 **Site web de l'édition 2025** : [ecolegreenit25.sciencesconf.org](https://ecolegreenit25.sciencesconf.org/)
+- 🌐 **Site web officiel de l'école** : [greenit-school.github.io](https://greenit-school.github.io)

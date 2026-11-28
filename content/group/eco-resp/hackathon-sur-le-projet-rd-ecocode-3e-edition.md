@@ -11,8 +11,10 @@ categories:
 archives: ["2024-06"]
 ---
 
-# 
+Le **"ecoCode challenge"** a eu lieu les **29 et 30 mai 2024** à **Paris**. 
 
-Le "ecoCode challenge" a eu lieu les 29 et 30 mai 2024à Paris. Près de 150 personnes au total ont ainsi contribué à la solution open source  _ecoCode_ , un plugin SonarQube pour l'éco-conception logicielle, porté coté recherche par Olivier Le Goaër.
+Près de 150 personnes au total ont ainsi contribué à la solution open source _ecoCode_, un plugin SonarQube pour l'éco-conception logicielle, porté côté recherche par **Olivier Le Goaër**.
 
-Pour en savoir plus : [ Site web](https://challenge.ecocode.io/)
+### En savoir plus
+
+🔗 [Site web du challenge](https://challenge.ecocode.io/)
