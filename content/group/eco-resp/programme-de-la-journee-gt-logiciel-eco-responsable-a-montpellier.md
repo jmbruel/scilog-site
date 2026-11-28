@@ -14,14 +14,13 @@ Un rappel pour notre journée d'étude le 26 novembre 2024 à Montpellier au LIR
 
 Vous trouverez ci-dessous le programme de la journée d’étude :  
 
-
 10:00 – 11:00 [Keynote] Florian Quèze (Mozilla), Firefox power profiling: a powerful visualization of web sustainability
 
 <https://docs.google.com/presentation/d/1Z16MW799WEdhMmscRX2bysyp8xfuBp1AlYCKWQt9kac/edit#slide=id.g17e349e19fc_0_403>
 
 11:00 – 11:30 Adel Noureddine (UPPA), Analyzing Software Energy Consumption
 
-<https://www.noureddine.org/media/pages/publications/1b8caf8a00-1732901426/noureddine-gtecoresp-26-11-2024.pdf>
+<https://www.noureddine.org/media/pages/publications/93b7f4df93-1732901426/noureddine-gtecoresp-26-11-2024.pdf>
 
 11:40 – 12:10 Quentin Perez (IRISA), Software Frugality in an Accelerating World: An Empirical Study of GitHub Action CI Energy Consumption
 
@@ -33,12 +32,11 @@ Vous trouverez ci-dessous le programme de la journée d’étude :
 
 14:30 – 15:30 Demo-time :
 
-EcoFLOC (H. Valera) :<https://drive.google.com/file/d/1U-KnN-ELtWB8kjZBzWtqY5-RpTqQvQmv/view>
+EcoFLOC (H. Valera) : <https://drive.google.com/file/d/1U-KnN-ELtWB8kjZBzWtqY5-RpTqQvQmv/view>
 
 JoularJX (A. Noureddine) :<https://www.noureddine.org/media/pages/publications/1b8caf8a00-1732901426/noureddine-gtecoresp-26-11-2024.pdf>
 
 ecoCode (O. Le Goaer) : pas de fichier
-
   
 15:40 - 17:00 Table ronde : REX enseignement Green IT (N. Valles/A. Noureddine) — avec le soutien du CMA Verdinum
 
