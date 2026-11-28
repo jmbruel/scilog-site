@@ -16,7 +16,7 @@ La journée d'étude du **GT Logiciel Eco-Responsable** se déroulera en présen
 
 - **10:00 – 11:00** | 🇳🇱 **June Sallou** — *Greening AI: Is it too complex?*
 - **11:00 – 11:30** | 🇫🇷 **Adel Noureddine** — *Influencing end users’ behavior regarding software energy : insights from the Behave project*
-- **11:30 – 12:00** | 🇧🇪 **Jérôme Maqué** — *Energy Codesumption, Leveraging Test Execution for Source Code Energy Consumption Analysis*
+- **11:30 – 12:00** | 🇧🇪 **Jérôme Maquoi** — *Energy Codesumption, Leveraging Test Execution for Source Code Energy Consumption Analysis*
 
 > **Pause déjeuner**
 
