@@ -17,8 +17,11 @@ L'objectif de cette école d'été est d'inviter les meilleurs experts scientifi
 
 L'école invite des intervenants variés (enseignants-chercheurs, chercheurs et professionnels), reconnus dans les domaines du calcul durable, des technologies numériques responsables et des systèmes économes en énergie. Ces experts viennent d'universités, centres de recherche, associations et entreprises françaises et internationales.
 
-- Dates : du 22 au 26 juin 2026
-- Lieu : École Polytechnique, à Paris
-- Public visé : étudiants (master, doctorat, post-doctorat) et professionnels
-- Langue d'enseignement : anglais
-- Site web officiel : https://e4c.ip-paris.fr/en/formations/autres-actions-pedagogiques-et-soft-skills/summer-schools/e4c-green-it-summer-school-2026
+### Informations clés
+
+- 📅 **Dates** : du 22 au 26 juin 2026
+- 📍 **Lieu** : École Polytechnique, à Paris
+- 👥 **Public visé** : étudiants (master, doctorat, post-doctorat) et professionnels
+- 🇬🇧 **Langue d'enseignement** : anglais
+- 🌐 **Site web officiel** : [e4c.ip-paris.fr](https://e4c.ip-paris.fr/en/formations/autres-actions-pedagogiques-et-soft-skills/summer-schools/e4c-green-it-summer-school-2026)
+- 🌐 **Site web officiel de l'école** : [greenit-school.github.io](https://greenit-school.github.io)
