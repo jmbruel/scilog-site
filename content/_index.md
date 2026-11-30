@@ -13,7 +13,7 @@ _Le {{% scilog %}} (Groupement de Recherche en Sciences du Logiciel) est une uni
 
 Vous trouverez sur ce site les dernières actualités relatives au {{% scilog %}} :
 
-  * [Prochaines journées nationales](action/national-day/) (juin 2026)
+  * [Prochaines journées nationales](action/national-day/) (juin 2027)
   * [Annonces de conférences, ateliers et journées de travail](/action/)
   * [Calendrier des évènements](/calendrier/) (réunions, conférences, soutenances, appels)
 
