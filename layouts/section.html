@@ -2,7 +2,10 @@
   <h1>{{ .Title }}</h1>
   {{ .Content }}
   {{ range .Pages }}
-    <h2><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></h2>
-    {{ if not $.Params.titles_only }}{{ .Summary }}{{ end }}
+    {{/* Chaque entrée est isolée dans son conteneur : selon la version de Hugo, le résumé automatique peut être coupé à l'intérieur d'un bloc (ex. <blockquote>) sans le refermer. Le </div> ferme alors ce bloc et l'entrée suivante n'est plus décalée. */}}
+    <div class="section-entry">
+      <h2><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></h2>
+      {{ if not $.Params.titles_only }}<div class="section-entry-summary">{{ .Summary }}</div>{{ end }}
+    </div>
   {{ end }}
 {{ end }}
