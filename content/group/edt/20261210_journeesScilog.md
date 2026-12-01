@@ -9,15 +9,17 @@ La prochaine journée Jumeaux Numériques du GDR Scilog aura lieu à Toulouse, l
 
 **Programme**
  
-- 8h30-9h00 : Accueil
-- 9h00-9h30 : Démarrage
-- 9h30-11h00 : 3 Présentations
-- 11h00-11h30 : Discussions autour d'un café
-- 11h30-12h30 : 3 Présentations
-- repas
-- 14h00-15h30 : atelier en groupe : les sujets transversaux aux jumeaux numériques
-- 16h00-17h00 : restitution
-- discussions et fin de journée
+- Accueil (8h45-9h00)
+- Introduction (9h00-9h30)
+- SAGIP – CT Jnum – Sébastien Henry (9h30-10h15)
+- Discussions autour d’un café (10h15-10h30)
+- 5 présentations de travaux (20 minutes par présentation) (10h30-12h10)
+- Présentation des ateliers (12h10-12h30)
+- Repas
+- Ateliers (14h00-15h20)
+- Restitution des ateliers (15h20-16h00)
+- Clôture (16h00-16h30)
+
 
 **Lieu de rassemblement**
 

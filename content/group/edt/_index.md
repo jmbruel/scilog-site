@@ -74,7 +74,7 @@ La réalisation d’instances de jumeau numérique sera un moyen de valider les 
 
 ## Précédents évènements
 
-- [10/12/2026 - 3ème journée Jumeaux Numériques](./20261210_journeesScilog)
+- [10/12/2026 - 3ème journée Jumeaux Numériques](./20261210_journeesscilog)
 
 - [17/03/2026 - soirée Jumeaux Numériques](https://gdr-scilog.cnrs.fr/group/edt/20260317_soiree_jjn/)
 
