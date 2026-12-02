@@ -15,7 +15,7 @@ Plusieurs actions sont actuellement en cours
   * [Prix de thèse GDR SciLog](/action/prix-de-these-gpl)
   * [Journées nationales](/journees/)
   * [Ateliers CONCOURS](/action/atelier-de-preparation-aux-concours2026/)
-  * [Chaîne Canal-U](/action/chaine-canal-u/)
+  * [Chaîne Canal-U](/action/canal-u/)
 
 
 
