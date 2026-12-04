@@ -6,9 +6,13 @@ type: "page"
 categories: ["news"]
 ---
 
+## Changement de date
+
+Le webinaire aura lieu le **Jeudi 10 décembre** au lieu du mercredi 9.
+
 ## Informations utiles
 
-- Horaire: **Mercredi 9 décembre 2026, 13h30-14h30 (CEST)**
+- Horaire: **~~Mercredi 9 décembre~~Jeudi 10 décembre 2026, 13h30-14h30 (CEST)**
 - Orateur: **Romain Pascual**
 - Titre: **When Engineer(ing Model)s Disagree: Consistency as an Interoperability Problem**
 - Lien: https://visio.numerique.gouv.fr/kbq-wtjp-rpv
