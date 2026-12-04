@@ -38,7 +38,7 @@ Download the program as a [PDF](/assets/pdf/se4sec27-programme.pdf).
 | <span style="color:DarkGreen">**11:00**</span> | <span style="color:DarkGreen">**Coffee break**</span> |
 | |  |
 | | <span style="color:DarkRed">**SESSION 2** - Chair: *Antoine Rollet, LaBRI*</span> |
-| <span style="color:DarkRed">**11:20**</span> | <span style="color:DarkRed">**KEYNOTE** **- Title TBD**</span><br> *Clémentine Maurice, CNRS Lille* |
+| <span style="color:DarkRed">**11:20**</span> | <span style="color:DarkRed">**KEYNOTE** **- Building a safer open source supply chain with Software Heritage, the Great Library of source code**</span><br> *Stefano Zacchiroli, Télécom Paris* |
 | **11:50** | **You can avoid most attacks with this simple trick! Discover dependency cooldown**<br>*Thibaud Cartegnie, Inria Lille* |
 | **12:10** | **Security and compliance of ERC-20 tokens: from static analysis and testing to formal verification**<br>*Yliès Falcone, Université Grenoble-Alpes* |
 | |  |
