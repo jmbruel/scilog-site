@@ -18,4 +18,4 @@ La journée d'étude du [GT Logiciel Eco-Responsable](/group/eco-resp/) se déro
 
 ### Inscriptions et matériel
 
-*À venir.*
+Pour s'inscrire : [lien d'inscription](https://evento.renater.fr/survey/journee-gt-logiciel-eco-responsable-2027-lille-sqp14z0f).
