@@ -5,12 +5,13 @@
   </h1>
   <h3 class="description-titre">
     GDR Sciences du Logiciel
+  </h3>
   </div>
 
   <div class="form">
-    <form id="searchform" onsubmit="return false;">
-      <label for="s" class="label"></label>
-      <input type="text" class="field" name="s" id="s" placeholder="Search">
+    <form id="searchform" role="search" onsubmit="return false;">
+      <label for="s" class="visually-hidden">Rechercher sur le site</label>
+      <input type="search" class="field" name="s" id="s" placeholder="Rechercher sur le site…" enterkeyhint="search">
     </form>
     <div id="search_results_container"></div>
   </div>

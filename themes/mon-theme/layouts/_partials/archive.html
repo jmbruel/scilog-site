@@ -1,5 +1,5 @@
-<div class="sidebar">
-  <h3>Archives</H3>
+<details class="archive-panel" open>
+  <summary>Archives</summary>
   <ul>
     {{/* Récupérer les archives dans un tableau triable */}}
     {{ $archives := slice }}
@@ -31,4 +31,4 @@
       </li>
     {{ end }}
   </ul>
-</div>
+</details>

@@ -6,7 +6,7 @@
 /* ---- Menu principal ----
    Avec l'entrée « Calendrier », 8 entrées : l'espacement passe de 2rem à 1.75rem
    (identique entre toutes les entrées) pour que le menu reste sur une ligne. */
-@media (min-width: 769px) {
+@media (min-width: 1025px) {
   .site-bg .site-container .hero-banner .hero-nav ul { gap: 1.75rem; }
 }
 
@@ -233,4 +233,10 @@
     font-size: 0;
   }
   .cal-month-title { min-width: 0; font-size: 1.05rem; }
+}
+
+@media (max-width: 1024px) {
+  .cal-btn, .cal-check, .cal-multi summary { min-height: 44px; box-sizing: border-box; }
+  .cal-multi summary { padding: 0.6rem 0; }
+  .cal-check input { width: 1.1rem; height: 1.1rem; }
 }

@@ -170,7 +170,8 @@ a:hover {
   transition: opacity 0.2s ease;
 }
 
-.site-bg .site-container .hero-banner .hero-nav li.dropdown:hover .dropdown-menu {
+.site-bg .site-container .hero-banner .hero-nav li.dropdown:hover .dropdown-menu,
+.site-bg .site-container .hero-banner .hero-nav li.dropdown:focus-within .dropdown-menu {
   opacity: 1;
   visibility: visible;
 }
@@ -320,382 +321,248 @@ a:hover {
 /* # ==== Responsive CSS Media Selectors ==== # */
 /* # ======================================== # */
 
-/* #### width < 768px #### */
-@media (max-width: 768px) {
+/* Tableaux et code : le défilement reste dans le contenu concerné. */
+.table-scroll,
+.content pre {
+  max-width: 100%;
+  overflow-x: auto;
+}
 
-  body.mobile-nav-open {
-    overflow: hidden;
-  }
+.table-scroll { margin: 1rem 0; }
+.table-scroll table { margin: 0; }
 
-  body, .site-bg {
-    background: #fff;
-  }
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+:focus-visible {
+  outline: 3px solid #087ca2;
+  outline-offset: 3px;
+}
+
+.archive-panel summary {
+  padding: 0.75rem 0;
+  font-size: 1.1rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* La navigation compacte convient aussi aux téléphones en paysage. */
+@media (max-width: 1024px) {
+  :root { --mobile-header-height: 4rem; }
+  html { scroll-padding-top: calc(var(--mobile-header-height) + 1rem); }
+  body.mobile-nav-open { overflow: hidden; }
+  body, .site-bg { background: #fff; }
 
   .site-bg .site-container {
     margin: 0;
     border-radius: 0;
     max-width: 100%;
     box-shadow: none;
-    background: #fff;
-    padding-top: 2.9rem;
+    padding-top: var(--mobile-header-height);
+    padding-bottom: 1rem;
   }
 
   .site-bg .site-container main {
-    padding: 0.75rem 0;
-    margin: 0 0.5rem;
+    padding: 1rem clamp(1rem, 4vw, 2rem);
   }
 
-  /* No banner image for phones? */
-  .site-bg .site-container .hero-banner .slides-wrapper {
-    display: none !important;
-  }
-
-  .site-bg .site-container .hero-banner .hero-image {
-    display: none !important;
-  }
-
-  .site-bg .site-container .hero-banner {
-    position: static;
-    padding-bottom: 0;
-  }
-  /* à revenir dessus dans V2 : z index to fix, stackking issues with nav */
-  .site-bg .site-container .body-header {
-    /* à revenir dessus dans V2 : Parent margin problem? */
-    flex-direction: column;
-    align-items: center;
-    margin: 0;
-    padding: 0.5rem 0.75rem;
-    gap: 0;
-    text-align: center;
-  }
-
+  .site-bg .site-container .hero-banner .hero-image,
+  .site-bg .site-container .hero-banner .slides-wrapper,
   .site-bg .site-container .body-header .container-titreDescription {
-    display: none !important;
+    display: none;
   }
 
-  .site-bg .site-container .body-header img {
-    display: none !important;
+  .site-bg .site-container .body-header {
+    display: block;
+    margin: 0;
+    padding: 0.75rem clamp(1rem, 4vw, 2rem);
+    border-bottom: 1px solid #e3ebef;
+    background: #f6f9fa;
   }
 
-  .site-bg .site-container .body-header .form {
-    order: 1;
-    width: 100%;
-    margin-left: 0;
-  }
-
+  .site-bg .site-container .body-header .form { width: 100%; margin: 0; }
   .site-bg .site-container .body-header .form .field {
     width: 100%;
+    min-height: 44px;
     box-sizing: border-box;
-  }
-  /* Navbar mobile */
-  .site-bg .site-container .hero-banner .hero-nav {
-    position: fixed;
-    top: 0;
-    left: 0;
-    right: 0;
-    bottom: auto;
-    display: flex;
-    flex-direction: row;
-    justify-content: space-between;
-    align-items: center;
-    padding: 0.5rem 0.75rem;
-    background: #1c2b36;
-    z-index: 20;
-    overflow: visible;
+    padding: 0.65rem 0.8rem;
+    border: 1px solid #bdcdd4;
+    border-radius: 8px;
+    background: #fff;
+    color: #1c2b36;
+    font: inherit;
+    font-size: 1rem;
   }
 
-  .hero-nav .nav-site-label {
-    display: block;
-    color: #a8ccd8;
-    font-size: 0.78rem;
-    font-weight: 600;
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
+  .site-bg .site-container .hero-banner { position: static; }
+  .site-bg .site-container .hero-banner .hero-nav {
+    position: fixed;
+    inset: 0 0 auto;
+    height: var(--mobile-header-height);
+    box-sizing: border-box;
+    padding: 0 1rem;
+    display: flex;
+    justify-content: space-between;
+    background: #1c2b36;
+    z-index: 20;
+  }
+
+  .site-bg .site-container .hero-banner .hero-nav .nav-site-label {
+    display: flex;
+    align-items: center;
+    min-height: 44px;
+    color: #fff;
+    font-weight: 700;
+    font-size: 1.1rem;
   }
 
   .site-bg .site-container .hero-banner .hero-nav .mobile-menu-toggle {
-    display: inline-flex !important;
-    align-items: center;
-    justify-content: center;
-    height: 1.9rem;
-    padding: 0 0.85rem;
-    border: 1px solid rgba(255,255,255,0.25);
-    border-radius: 0;
-    background: rgba(255,255,255,0.08);
+    display: block;
+    min-height: 44px;
+    padding: 0.5rem 0.85rem;
+    border: 1px solid #81949f;
+    border-radius: 8px;
+    background: transparent;
     color: #fff;
-    font-size: 0.8rem;
-    font-weight: 600;
-    font-family: inherit;
+    font: inherit;
     cursor: pointer;
-    -webkit-appearance: none;
-    appearance: none;
-    white-space: nowrap;
-    letter-spacing: 0.04em;
-    transition: background 0.15s;
   }
 
-  .site-bg .site-container .hero-banner .hero-nav .mobile-menu-toggle:hover {
-    background: rgba(255,255,255,0.15);
-  }
-  .site-bg .site-container .hero-banner .hero-nav.menu-open::before {
-    content: "";
+  .site-bg .site-container .hero-banner .hero-nav > ul {
     position: fixed;
-    inset: 0;
-    background: rgba(0,0,0,0.4);
-    z-index: 1000;
-  }
-  .site-bg .site-container .hero-banner .hero-nav ul {
-    position: fixed;
-    top: 0;
-    right: 0;
-    width: min(80vw, 280px);
-    height: 100dvh;
-    transform: translateX(100%);
-    transition: transform 0.22s ease, opacity 0.18s ease;
-    z-index: 1001;
-    flex-direction: column;
-    gap: 0;
-    overflow-y: auto;
-    overflow-x: hidden;
-    margin: 0;
-    padding: 0;
-    background: #ffffff;
-    border-left: 1px solid #e0e0e0;
-    opacity: 0;
+    inset: var(--mobile-header-height) 0 0;
+    display: block;
     visibility: hidden;
-    pointer-events: none;
-    list-style: none;
-    box-sizing: border-box;
-  }
-
-  .site-bg .site-container .hero-banner .hero-nav.menu-open ul {
-    transform: translateX(0);
-    opacity: 1;
-    visibility: visible;
-    pointer-events: auto;
-  }
-  .site-bg .site-container .hero-banner .hero-nav li {
-    border-radius: 0;
+    overflow-y: auto;
+    overscroll-behavior-y: contain;
+    padding: 0.5rem 1rem max(1rem, env(safe-area-inset-bottom));
     background: #fff;
-    margin: 0;
+    border-top: 1px solid #dbe5e9;
+  }
+
+  .site-bg .site-container .hero-banner .hero-nav.menu-open > ul { visibility: visible; }
+  .site-bg .site-container .hero-banner .hero-nav li {
     position: static;
-    width: auto;
-    height: auto;
-    min-height: unset;
-    overflow: visible;
-    border: none;
-    border-bottom: 1px solid #efefef;
+    border-bottom: 1px solid #e3ebef;
   }
 
-  .hero-nav li.dropdown {
+  .site-bg .site-container .hero-banner .hero-nav li.dropdown {
     display: flex;
-    flex-direction: row;
-    align-items: stretch;
     flex-wrap: wrap;
-    overflow: visible;
-    background: #fff !important;
+    align-items: stretch;
   }
 
-  .hero-nav li.dropdown > a {
-    flex: 1;
-    min-width: 0;
-    font-size: 0.9rem;
-    font-weight: 500;
-    padding: 0.75rem 1rem;
-    color: #1c2b36;
-    background: #fff !important;
-  }
-
-  .site-bg .site-container .hero-banner .hero-nav li:not(.dropdown) > a {
-    font-size: 0.9rem;
-    font-weight: 500;
-    padding: 0.75rem 1rem;
-    color: #1c2b36;
-    display: block;
-  }
-  .hero-nav li.dropdown > .dropdown-toggle-arrow {
-    display: flex !important;
-    align-items: center;
-    justify-content: center;
-    cursor: pointer;
-    width: 3rem;
-    flex-shrink: 0;
-    flex-grow: 0;
-    border-left: 1px solid #efefef;
-    color: #aaa;
-    font-size: 0.6rem;
-    user-select: none;
-    transition: color 0.15s, background 0.15s;
-  }
-
-  .hero-nav li.dropdown.open > .dropdown-toggle-arrow {
-    color: #036085;
-    background: #f0f8fb;
-  }
-  .site-bg .site-container .hero-banner .hero-nav .dropdown-menu {
-    display: none !important;
-    flex-basis: 100%;
-    flex-shrink: 0;
-    order: 3;
-    width: 100%;
-    margin: 0;
-    padding: 0;
-    list-style: none;
-    background: #f7f7f7;
-    border-top: 1px solid #e8e8e8;
+  .site-bg .site-container .hero-banner .hero-nav li a {
+    padding: 0.85rem 0.75rem;
+    min-height: 48px;
     box-sizing: border-box;
+    color: #1c2b36;
+    font-size: 1rem;
+    line-height: 1.5;
   }
 
-  .site-bg .site-container .hero-banner .hero-nav .dropdown-menu li {
-    background: none;
-    border: none;
-    border-bottom: 1px solid #efefef;
-    margin: 0;
-    height: auto;
-    min-height: unset;
-    overflow: visible;
-  }
-
-  .site-bg .site-container .hero-banner .hero-nav .dropdown-menu li:last-child {
-    border-bottom: none;
-  }
-
-  .site-bg .site-container .hero-banner .hero-nav .dropdown-menu li a {
-    color: #036085;
-    font-size: 0.85rem;
-    font-weight: 400;
-    padding: 0.6rem 1rem 0.6rem 1.75rem;
+  .site-bg .site-container .hero-banner .hero-nav li.dropdown > a { flex: 1; }
+  .site-bg .site-container .hero-banner .hero-nav li a:hover { background: #edf5f8; }
+  .site-bg .site-container .hero-banner .hero-nav .dropdown-toggle-arrow {
     display: block;
+    flex: 0 0 52px;
+    min-height: 48px;
+    border: 0;
+    border-left: 1px solid #e3ebef;
+    border-radius: 0;
+    background: #f6f9fa;
+    color: #036085;
+    font-size: 0.8rem;
+    cursor: pointer;
   }
 
-  .site-bg .site-container .hero-banner .hero-nav .dropdown-menu li a:hover {
-    color: #024a66;
-    background: #eef6fa;
-    text-decoration: none;
-  }
-  .site-bg .site-container .hero-banner .hero-nav li.dropdown:hover .dropdown-menu {
-    display: none !important;
-  }
-  .site-bg .site-container .hero-banner .hero-nav.menu-open ul li a,
-  .site-bg .site-container .hero-banner .hero-nav.menu-open ul li.dropdown > a,
-  .site-bg .site-container .hero-banner .hero-nav.menu-open ul li:not(.dropdown) > a {
-    color: #1c2b36 !important;
-    background: #fff !important;
+  .site-bg .site-container .hero-banner .hero-nav .dropdown-toggle-arrow[aria-expanded="true"] {
+    background: #dceef5;
   }
 
-  .site-bg .site-container .hero-banner .hero-nav.menu-open ul li a:hover {
-    color: #036085 !important;
-    background: #f5f9fb !important;
+  .site-bg .site-container .hero-banner .hero-nav .dropdown-menu {
+    position: static;
+    display: none;
+    flex: 0 0 100%;
+    min-width: 0;
+    opacity: 1;
+    visibility: inherit;
+    transition: none;
+    background: #f6f9fa;
   }
 
-  .site-bg .site-container .hero-banner .hero-nav.menu-open ul .dropdown-menu li a {
-    color: #036085 !important;
-    background: #f7f7f7 !important;
+  .site-bg .site-container .hero-banner .hero-nav li.dropdown.open > .dropdown-menu { display: block; }
+  .site-bg .site-container .hero-banner .hero-nav .dropdown-menu li:last-child { border: 0; }
+  .site-bg .site-container .hero-banner .hero-nav .dropdown-menu li a {
+    padding-left: 1.5rem;
+    color: #036085;
+    font-weight: 400;
   }
 
-  .site-bg .site-container .hero-banner .hero-nav.menu-open ul .dropdown-menu li a:hover {
-    color: #024a66 !important;
-    background: #eef6fa !important;
-  }
-
-  .site-bg .site-container .hero-banner .hero-nav.menu-open ul li.dropdown {
-    background: #fff !important;
-  }
-
-  .site-bg .site-container .hero-banner .hero-nav.menu-open ul li.dropdown > a {
-    color: #1c2b36 !important;
-    background: #fff !important;
-  }
-  /* #### Archives en bas #### */
-  /* TODO pour V2 ? : J'aimerais bien faire un sidebar ou un under menu popup mais c'est ce qu'on aura pour la V1 */
   .site-bg .site-container .main-test {
     flex-direction: column;
-    gap: 0;
-    overflow: visible;
+    gap: 2rem;
     margin: 0;
   }
 
-  .site-bg .site-container .main-test .content {
-    order: 1;
+  .site-bg .site-container .main-test > .content {
     width: 100%;
     box-sizing: border-box;
-    padding: 0.75rem 1rem;
-    font-size: 0.97rem;
-    line-height: 1.6;
+    font-size: 1rem;
+    line-height: 1.65;
   }
 
-  .site-bg .site-container .main-test .content img,
-  .site-bg .site-container .main-test .content figure,
-  .site-bg .site-container .main-test .content iframe {
-    display: block;
-    max-width: 100%;
-    height: auto;
-    margin-left: auto;
-    margin-right: auto;
-  }
+  .content h1 { font-size: clamp(1.65rem, 4.5vw, 2rem); line-height: 1.25; }
+  .content h2 { font-size: 1.35rem; line-height: 1.35; }
+  .content h3 { font-size: 1.15rem; line-height: 1.4; }
+  .content p { margin: 0 0 1rem; }
+  .content ul, .content ol { padding-left: 1.35rem; }
+  .content li { margin-bottom: 0.4rem; }
+  .content img, .content video { max-width: 100%; height: auto; }
+  .content figure { max-width: 100%; margin: 1rem 0; }
+  .content iframe, .content object, .content embed { max-width: 100%; }
+  .content blockquote { margin: 1rem 0; padding-left: 1rem; border-left: 3px solid #dbe5e9; }
 
-  .site-bg .site-container .main-test .content p {
-    margin: 0 0 0.7rem;
-  }
+  .news-list { margin-left: 0 !important; padding-left: 0 !important; }
+  .news-item { padding: 1.25rem 0; }
+  .news-item > a:first-child { display: block; font-weight: 700; line-height: 1.4; margin-bottom: 0.75rem; }
+  .news-item > a:last-child { display: inline-block; padding: 0.5rem 0; }
+  .section-entry { padding: 0.5rem 0; border-bottom: 1px solid #e3ebef; }
 
-  .site-bg .site-container .main-test .content ul,
-  .site-bg .site-container .main-test .content ol {
-    margin: 0.35rem 0 0.75rem;
-    padding-left: 1.15rem;
-  }
-
-  .site-bg .site-container .main-test .content li {
-    margin: 0 0 0.3rem;
-  }
-
-  .news-item {
-    padding: 0.75rem 1rem;
-  }
-
-  .news-list {
-    margin-left: 0 !important;
-    padding-left: 0 !important;
-  }
-
-  .site-bg .site-container .main-test .sidebar {
-    order: 2;
-    min-width: auto;
-    max-width: none;
+  .site-bg .site-container .main-test > .sidebar {
+    min-width: 0;
     width: 100%;
-    border-top: 1px solid #eee;
-    padding: 0.75rem 1rem 0;
-    margin-top: 0.5rem;
-    max-height: 38vh;
-    overflow-y: auto;
-    box-sizing: border-box;
+    border-top: 1px solid #dbe5e9;
   }
 
-  /* #### Archives mobile #### */
-  .site-bg .site-container .main-test .sidebar h3 {
-    margin-left: 0;
-    font-size: 0.96rem;
-    margin-top: 0;
-    margin-bottom: 0.35rem;
+  .archive-panel summary { min-height: 44px; box-sizing: border-box; color: #036085; }
+  .archive-panel ul {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(135px, 1fr));
+    gap: 0.25rem 0.75rem;
+    padding: 0;
+    list-style: none;
   }
 
   .site-bg .site-container .main-test .sidebar a {
-    font-size: 0.83rem;
-    line-height: 1.32;
+    display: block;
+    padding: 0.65rem 0;
+    min-height: 44px;
+    box-sizing: border-box;
+    font-size: 0.95rem;
     white-space: normal;
   }
 
-  .site-bg .site-container .main-test .sidebar .liens-colonnes h3 {
-    margin-left: 0;
-    font-size: 0.9rem;
-  }
-
-  .site-bg .site-container .main-test .sidebar .liens-colonnes a {
-    font-size: 0.8rem;
-  }
-
-  .site-bg .site-container footer {
-    padding: 1rem;
-  }
+  .site-bg .site-container footer { margin-top: 1rem; padding: 1rem; }
 }
 
 /* Style par défaut des tableaux. Les sélecteurs restent peu spécifiques

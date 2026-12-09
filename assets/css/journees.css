@@ -541,3 +541,10 @@
 @media (max-width: 600px) {
   .je-hero-inner { padding: 2rem 1rem; }
 }
+
+@media (max-width: 1024px) {
+  .je-nav { top: var(--mobile-header-height); }
+  .je-nav a { min-height: 44px; box-sizing: border-box; display: flex; align-items: center; }
+  .je-section, .je-day, .je-content [id] { scroll-margin-top: 8rem; }
+  .je-view-switch button { min-height: 44px; }
+}
