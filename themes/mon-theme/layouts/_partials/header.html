@@ -9,10 +9,11 @@
   </div>
 
   <div class="form">
-    <form id="searchform" role="search" onsubmit="return false;">
+    <form id="searchform" role="search" action="{{ "search/" | relURL }}" method="get">
       <label for="s" class="visually-hidden">Rechercher sur le site</label>
-      <input type="search" class="field" name="s" id="s" placeholder="Rechercher sur le site…" enterkeyhint="search">
+      <input type="search" class="field" name="query" id="s" placeholder="Rechercher sur le site…" enterkeyhint="search">
+      <button type="submit" class="search-submit">Rechercher</button>
     </form>
-    <div id="search_results_container"></div>
+    <noscript>Activez JavaScript pour utiliser la recherche.</noscript>
   </div>
 </div>

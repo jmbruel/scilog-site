@@ -585,3 +585,57 @@ td {
 th {
   border-bottom: 2px solid #999;
 }
+
+/* Actualités et recherche : une hiérarchie et des espacements communs. */
+.news-section { margin-top: 2rem; }
+.news-item, .search-result {
+  padding: 1.25rem 0;
+  border-top: 1px solid #dbe5e9;
+}
+.news-item:hover { background: transparent; }
+.news-item h3, .search-result h2 {
+  margin: 0.4rem 0 0.65rem;
+  font-size: 1.2rem;
+  line-height: 1.4;
+}
+.news-item .news-meta, .search-date {
+  margin: 0;
+  color: #52636e;
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+.news-summary, .search-result p { line-height: 1.6; }
+.news-read-more { display: inline-block; padding: 0.5rem 0; }
+#searchform { display: flex; gap: 0.5rem; align-items: stretch; }
+.site-bg .site-container .body-header .form {
+  flex: 1;
+  width: auto;
+  margin: auto 1.25rem auto 2rem;
+}
+.site-bg .site-container .body-header .form .field {
+  flex: 1;
+  width: 100%;
+  min-width: 0;
+  min-height: 44px;
+  box-sizing: border-box;
+}
+.search-submit, .search-back, .search-more {
+  min-height: 44px;
+  padding: 0.6rem 0.8rem;
+  border: 1px solid #036085;
+  border-radius: 6px;
+  background: #fff;
+  color: #036085;
+  font: inherit;
+  cursor: pointer;
+}
+.search-submit { background: #036085; color: #fff; }
+.search-back { margin-bottom: 0.75rem; }
+.search-results [hidden], .search-original[hidden], .search-results[hidden] { display: none; }
+@media (max-width: 1024px) {
+  .site-bg .site-container .body-header .form { width: 100%; margin: 0; }
+}
+@media (max-width: 360px) {
+  #searchform { flex-wrap: wrap; }
+  .site-bg .site-container .body-header .form .field { flex-basis: 100%; }
+}
