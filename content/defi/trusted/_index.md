@@ -1,5 +1,6 @@
 ---
 title: "Trusted : Confiance et traçabilité dans la production de logiciels"
+linkTitle: "Trusted"
 type: page
 date: "2026-11-03T11:20:58Z"
 draft: false

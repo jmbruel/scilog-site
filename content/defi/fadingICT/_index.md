@@ -1,5 +1,6 @@
 ---
 title: "FadingICT : Scénarios décroissants du numérique"
+linkTitle: "FadingICT"
 type: page
 date: "2026-02-23T11:20:58Z"
 draft: false

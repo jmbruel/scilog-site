@@ -71,7 +71,7 @@
             <li>
               <a
                 href="{{ if .RelPermalink }}{{ .RelPermalink }}{{ else }}{{ $.RelPermalink }}{{ .File.BaseFileName }}/{{ end }}">
-                {{ if .Title }}{{ .Title }}{{ else }}{{ .File.BaseFileName }}{{ end }}
+                {{ if .LinkTitle }}{{ .LinkTitle }}{{ else }}{{ .File.BaseFileName }}{{ end }}
               </a>
             </li>
             {{ end }}
