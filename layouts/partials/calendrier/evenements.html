@@ -3,7 +3,7 @@
        (content/journees/<année>/). Utilisé par la page /calendrier/, son flux
        JSON (lu par l'application mobile) et le shortcode prochains-evenements.
        Usage : {{ $events := partial "calendrier/evenements.html" . }} */ -}}
-{{- $cal := site.Data.calendrier }}
+{{- $cal := hugo.Data.calendrier }}
 {{- $events := slice }}
 
 {{- range $cal.evenements }}

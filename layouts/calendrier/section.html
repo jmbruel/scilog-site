@@ -4,7 +4,7 @@
        en JavaScript (assets/js/calendrier.js) ; une liste simple reste
        visible sans JavaScript. Guide : docs/calendrier.md */ -}}
 {{ define "main" }}
-{{- $cal := site.Data.calendrier }}
+{{- $cal := hugo.Data.calendrier }}
 {{- $events := partial "calendrier/evenements.html" . }}
 {{- $data := dict "types" $cal.types "groupes" $cal.groupes "defis" $cal.defis "evenements" $events }}
 
