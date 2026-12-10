@@ -1,24 +1,23 @@
-[
-{{- $pages := where .Site.Pages "Kind" "page" -}}
-{{- range $index, $page := $pages -}}
-  {{- if gt $index 0 }},{{ end }}
-  {{- $summary := $page.Summary | plainify -}}
-  {{- $content := $page.Content | plainify -}}
-  {
-    "title": {{ $page.Title | jsonify }},
-    "type": {{ $page.Type | jsonify }},
-    "section": {{ $page.Section | jsonify }},
-    "publishedAt": {{ $page.Date.Format "2006-01-02T15:04:05Z07:00" | jsonify }},
-    "url": {{ $page.RelPermalink | jsonify }},
-    "description": {{ $summary | jsonify }},
-    "readmore": {{ if lt (len $summary) (len $content) }}true{{ else }}false{{ end }},
-    "date": {{ $page.Date | time.Format "02/01/2006" | jsonify }},
-    "categories": [
-      {{- range $i, $cat := $page.Params.categories -}}
-        {{- if $i }},{{ end }}
-        { "name": {{ $cat | jsonify }}, "url": {{ printf "/categories/%s/" $cat | urlize | jsonify }} }
-      {{- end -}}
-    ]
-  }
+{{- $index := slice -}}
+{{- range where .Site.Pages "Kind" "in" (slice "page" "section") -}}
+  {{- if ne .RelPermalink ("search/" | relURL) -}}
+    {{- $description := .Summary | plainify | htmlUnescape | replaceRE `\s+` " " | strings.TrimSpace | truncate 220 -}}
+    {{- $categories := slice -}}
+    {{- range .Params.categories -}}
+      {{- $categories = $categories | append (dict "name" . "url" (printf "/categories/%s/" (. | urlize))) -}}
+    {{- end -}}
+    {{- $index = $index | append (dict
+      "title" .Title
+      "type" .Type
+      "section" .Section
+      "publishedAt" (.Date.Format "2006-01-02T15:04:05Z07:00")
+      "date" (.Date.Format "02/01/2006")
+      "categories" $categories
+      "readmore" (lt (len (.Summary | plainify)) (len (.Content | plainify)))
+      "url" .RelPermalink
+      "description" $description
+      "content" (.Plain | htmlUnescape)
+    ) -}}
+  {{- end -}}
 {{- end -}}
-]
+{{- $index | jsonify -}}

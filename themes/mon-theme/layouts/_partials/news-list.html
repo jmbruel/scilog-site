@@ -1,19 +1,18 @@
-<p style="margin-bottom: 1rem;">
-  <a href="">Dernières actualités</a>
-</p>
-<div class="news-list" style="margin-left: 2rem; padding-left: 1rem;"> 
-  {{ $news := where site.RegularPages "Type" "news" | first 10 }}
-  {{ range $news }}
-    {{ $summary := .Summary | plainify }}
-    {{ $content := .Content | plainify }}
-
-    <div class="news-item" style="margin-bottom: 1.5rem;">
-      <a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>
-      <p>{{ .Summary }}</p>
-
-      {{ if lt (len $summary) (len $content) }}
-        <a href="{{ .RelPermalink }}">Continuer à lire →</a>
-      {{ end }}
-    </div>
-  {{ end }}
-</div>
+<section class="news-section" aria-labelledby="news-heading">
+  <h2 id="news-heading">Dernières actualités</h2>
+  <div class="news-list">
+    {{ range first 10 (where site.RegularPages "Type" "news").ByDate.Reverse }}
+      <article class="news-item">
+        <p class="news-meta">
+          <time datetime="{{ .Date.Format "2006-01-02" }}">Publié le {{ partial "calendrier/date-fr.html" .Date }}</time>
+          {{ if in (slice "group" "defi") .Section }}
+            <span aria-hidden="true"> · </span><a href="{{ .Parent.RelPermalink }}">{{ .Parent.LinkTitle }}</a>
+          {{ end }}
+        </p>
+        <h3><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></h3>
+        <p class="news-summary">{{ .Summary | plainify | htmlUnescape | replaceRE `\s+` " " | strings.TrimSpace | truncate 200 }}</p>
+        <a class="news-read-more" href="{{ .RelPermalink }}" aria-label="Lire la suite : {{ .LinkTitle }}">Lire la suite →</a>
+      </article>
+    {{ end }}
+  </div>
+</section>

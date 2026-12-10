@@ -1,7 +1,7 @@
 {{- /* Flux JSON du calendrier (/calendrier/index.json), lu par l'application
        mobile GDR SciLog. Mêmes évènements que la page /calendrier/.
        Format des dates : "AAAA-MM-JJ" ou "AAAA-MM-JJTHH:MM" (heure de Paris). */ -}}
-{{- $cal := site.Data.calendrier }}
+{{- $cal := hugo.Data.calendrier }}
 {{- $events := partial "calendrier/evenements.html" . }}
 {{- dict
       "version" 1

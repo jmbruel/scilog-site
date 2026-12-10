@@ -1,5 +1,6 @@
 baseURL = "https://gdr-scilog.cnrs.fr"
 languageCode = 'fr-fr'
+defaultContentLanguage = 'fr'
 title = 'GDR SciLog'
 theme = "mon-theme"
 canonifyURLs = true

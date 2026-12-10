@@ -1,5 +1,6 @@
 ---
 title: "DevX (Developer eXperience)"
+linkTitle: "DevX"
 type: page
 date: "2024-06-23T11:20:58Z"
 draft: false

@@ -5,8 +5,6 @@ date: "2025-11-03T18:53:00Z"
 draft: false
 ---
 
-<img src="/assets/logo-scilog.png" alt="Logo SciLog" width="600" />
-
 # Bienvenue sur le site du GDR SciLog
 
 _Le {{% scilog %}} (Groupement de Recherche en Sciences du Logiciel) est une unité du [CNRS Sciences informatiques](http://www.cnrs.fr/ins2i/) qui regroupe la communauté scientifique française intéressée par le Génie Logiciel et la Programmation._

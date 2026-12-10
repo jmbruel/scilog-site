@@ -1,5 +1,6 @@
 ---
 title: "GL4Sec :  Outils de test et de vérification pour la sécurité"
+linkTitle: "GL4Sec"
 type: page
 date: "2026-08-18T11:20:58Z"
 draft: false

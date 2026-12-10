@@ -5,16 +5,18 @@
   </a>
 
   <!-- Navigation -->
-  <nav class="hero-nav" id="hero-nav">
-    <span class="nav-site-label">GDR SciLog</span>
-    <button class="mobile-menu-toggle" id="mobile-menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
-      ☰
+  <nav class="hero-nav" id="hero-nav" aria-label="Navigation principale">
+    <a class="nav-site-label site-brand" href="{{ "/" | relURL }}" aria-label="GDR SciLog — Accueil">
+      <img class="site-logo" src="{{ "assets/logo-scilog.png" | relURL }}" alt="GDR SciLog — Sciences du Logiciel" width="1150" height="394">
+    </a>
+    <button type="button" class="mobile-menu-toggle" id="mobile-menu-toggle" aria-controls="main-nav-list" aria-expanded="false">
+      ☰ Menu
     </button>
 
     <ul id="main-nav-list">
       {{ $menu := sort site.Menus.hero "Weight" }}
 
-      {{ range $menu }}
+      {{ range $index, $entry := $menu }}
 
       {{ $section := site.GetPage .URL }}
       {{ $children := slice }}
@@ -43,9 +45,9 @@
       {{ if gt (len $children) 0 }}
       <li class="dropdown">
         <a href="{{ .URL }}" class="dropdown-toggle">{{ .Name }}</a>
-        <span class="dropdown-toggle-arrow" tabindex="0" role="button" aria-label="Expand submenu">▼</span>
+        <button type="button" class="dropdown-toggle-arrow" aria-label="Sous-menu {{ .Name }}" aria-controls="submenu-{{ $index }}" aria-expanded="false">▼</button>
 
-        <ul class="dropdown-menu">
+        <ul class="dropdown-menu" id="submenu-{{ $index }}">
           {{/*
             Cas particulier des Journées nationales :
             - les éditions sont triées de la plus récente à la plus ancienne,
@@ -71,7 +73,7 @@
             <li>
               <a
                 href="{{ if .RelPermalink }}{{ .RelPermalink }}{{ else }}{{ $.RelPermalink }}{{ .File.BaseFileName }}/{{ end }}">
-                {{ if .Title }}{{ .Title }}{{ else }}{{ .File.BaseFileName }}{{ end }}
+                {{ if .LinkTitle }}{{ .LinkTitle }}{{ else }}{{ .File.BaseFileName }}{{ end }}
               </a>
             </li>
             {{ end }}
@@ -87,120 +89,7 @@
   </nav>
 </div>
 
-<script>
-  (function () {
-    var bannerImage = document.getElementById('hero-banner-image');
-    if (bannerImage) {
-      var bannerFiles = [
-        '/banner_1.jpg', '/banner_2.jpg', '/banner_3.jpg', '/banner_4.jpg', '/banner_5.jpg',
-        '/banner_6.jpg', '/banner_7.jpg', '/banner_8.jpg', '/banner_9.jpg', '/banner_10.jpg'
-      ];
-      bannerImage.src = bannerFiles[Math.floor(Math.random() * bannerFiles.length)];
-    }
-
-    function initNav() {
-      var nav = document.getElementById('hero-nav');
-      var toggleBtn = document.getElementById('mobile-menu-toggle');
-      var navList = document.getElementById('main-nav-list');
-      if (!nav || !toggleBtn || !navList) return;
-
-      function isMobile() { return window.innerWidth <= 768; }
-
-      function showMenu(menu) {
-        menu.style.cssText = 'display:block !important; position:static !important; visibility:visible !important; overflow:visible !important; height:auto !important; max-height:none !important; opacity:1 !important; width:100% !important;';
-      }
-
-      function hideMenu(menu) {
-        menu.style.cssText = 'display:none !important;';
-      }
-
-      function resetMenu(menu) {
-        menu.style.cssText = '';
-      }
-
-      function openMenu() {
-        nav.classList.add('menu-open');
-        document.body.classList.add('mobile-nav-open');
-        toggleBtn.setAttribute('aria-expanded', 'true');
-        toggleBtn.textContent = '✕ Fermer';
-      }
-
-      function closeMenu() {
-        nav.classList.remove('menu-open');
-        document.body.classList.remove('mobile-nav-open');
-        toggleBtn.setAttribute('aria-expanded', 'false');
-        toggleBtn.textContent = '☰';
-        navList.querySelectorAll('li.dropdown').forEach(function (li) {
-          li.classList.remove('open');
-          var menu = li.querySelector('.dropdown-menu');
-          if (menu) {
-            if (isMobile()) {
-              hideMenu(menu);
-            } else {
-              resetMenu(menu);
-            }
-          }
-        });
-      }
-
-      navList.querySelectorAll('.dropdown-menu').forEach(function (menu) {
-        if (isMobile()) {
-          hideMenu(menu);
-        } else {
-          resetMenu(menu);
-        }
-      });
-
-      toggleBtn.addEventListener('click', function () {
-        nav.classList.contains('menu-open') ? closeMenu() : openMenu();
-      });
-
-      nav.addEventListener('click', function (e) {
-        if (!isMobile()) return;
-        if (e.target === nav) closeMenu();
-      });
-
-      navList.querySelectorAll('.dropdown-toggle-arrow').forEach(function (arrow) {
-        arrow.addEventListener('click', function (e) {
-          e.preventDefault();
-          e.stopPropagation();
-          if (!isMobile()) return;
-
-          var parentLi = this.closest('li.dropdown');
-          if (!parentLi) return;
-          var menu = parentLi.querySelector('.dropdown-menu');
-          if (!menu) return;
-
-          var isCurrentlyOpen = parentLi.classList.contains('open');
-
-          navList.querySelectorAll('li.dropdown').forEach(function (li) {
-            li.classList.remove('open');
-            var m = li.querySelector('.dropdown-menu');
-            if (m) hideMenu(m);
-          });
-
-          if (!isCurrentlyOpen) {
-            parentLi.classList.add('open');
-            showMenu(menu);
-          }
-        });
-      });
-
-      navList.querySelectorAll('a').forEach(function (link) {
-        link.addEventListener('click', function () {
-          if (isMobile()) closeMenu();
-        });
-      });
-
-      window.addEventListener('resize', function () {
-        closeMenu();
-      });
-    }
-
-    if (document.readyState === 'loading') {
-      document.addEventListener('DOMContentLoaded', initNav);
-    } else {
-      initNav();
-    }
-  })();
-</script>
+{{ with resources.Get "js/navigation.js" }}
+  {{ $script := . | minify | fingerprint }}
+  <script src="{{ $script.RelPermalink }}" defer></script>
+{{ end }}

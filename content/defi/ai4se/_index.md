@@ -1,5 +1,6 @@
 ---
 title: "AI4SE : IA pour le Génie Logiciel"
+linkTitle: "AI4SE"
 type: page
 date: "2026-09-30T11:20:58Z"
 draft: false

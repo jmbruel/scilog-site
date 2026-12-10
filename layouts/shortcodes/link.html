@@ -1,5 +1,5 @@
 {{ $title := .Get "title" }}
-{{ $links := where .Site.Data.links "title" $title }}
+{{ $links := where hugo.Data.links "title" $title }}
 {{ $link := index $links 0 }}
 {{ if $link }}
   <a href="{{ $link.url }}" target="_blank" rel="noopener">{{ $link.title }}</a>

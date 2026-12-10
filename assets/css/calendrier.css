@@ -6,7 +6,7 @@
 /* ---- Menu principal ----
    Avec l'entrée « Calendrier », 8 entrées : l'espacement passe de 2rem à 1.75rem
    (identique entre toutes les entrées) pour que le menu reste sur une ligne. */
-@media (min-width: 769px) {
+@media (min-width: 1025px) {
   .site-bg .site-container .hero-banner .hero-nav ul { gap: 1.75rem; }
 }
 
@@ -25,8 +25,8 @@
 .cal-filters {
   margin: 1rem 0 1.5rem;
   padding: 0.75rem 0;
-  border-top: 1px solid #ccc;
-  border-bottom: 1px solid #ccc;
+  border-top: 1px solid var(--border, #ccc);
+  border-bottom: 1px solid var(--border, #ccc);
   font-size: 0.9rem;
 }
 
@@ -66,7 +66,7 @@
 
 .cal-multi { margin: 0.4rem 0; }
 .cal-multi summary { cursor: pointer; }
-.cal-count { font-weight: normal; color: #666; }
+.cal-count { font-weight: normal; color: var(--muted, #666); }
 
 .cal-checklist {
   display: flex;
@@ -87,7 +87,7 @@
   border: 0;
   padding: 0;
   background: none;
-  color: #036085;
+  color: var(--link, #036085);
 }
 
 .cal-actions .cal-btn:hover { text-decoration: underline; }
@@ -97,14 +97,14 @@
   font: inherit;
   font-size: 0.9rem;
   padding: 0.2rem 0.6rem;
-  border: 1px solid #ccc;
-  background: #fff;
-  color: #036085;
+  border: 1px solid var(--border, #ccc);
+  background: var(--surface, #fff);
+  color: var(--link, #036085);
   cursor: pointer;
 }
 
-.cal-btn:hover { background: #f2f2f2; }
-.cal-btn.is-active { color: #000; font-weight: bold; border-color: #888; }
+.cal-btn:hover { background: var(--surface-hover, #f2f2f2); }
+.cal-btn.is-active { color: var(--text, #000); font-weight: bold; border-color: var(--muted, #888); }
 .cal-btn--link { border-color: transparent; }
 
 /* ---- Barre d'outils ---- */
@@ -137,7 +137,7 @@
 .cal-table th {
   font-size: 0.8rem;
   font-weight: 600;
-  color: #667;
+  color: var(--muted, #667);
   text-transform: uppercase;
   padding: 0.3rem;
 }
@@ -146,17 +146,17 @@
   vertical-align: top;
   height: 4.75rem;
   padding: 0.25rem;
-  border: 1px solid #e3e8ee;
+  border: 1px solid var(--border, #e3e8ee);
   overflow: hidden;
 }
 
-.cal-day--other { background: #fafbfc; }
-.cal-day--other .cal-day-num { color: #b0b8c1; }
+.cal-day--other { background: var(--surface-soft, #fafbfc); }
+.cal-day--other .cal-day-num { color: var(--muted, #b0b8c1); }
 
 .cal-day-num {
   display: inline-block;
   font-size: 0.8rem;
-  color: #445;
+  color: var(--muted, #445);
   margin-bottom: 0.15rem;
 }
 
@@ -196,29 +196,29 @@
 
 .cal-event {
   padding: 1rem 0.5rem;
-  border-top: 1px solid #ccc;
+  border-top: 1px solid var(--border, #ccc);
 }
 
-.cal-event:hover { background-color: #f2f2f2; transition: all 0.2s ease-out; }
-.cal-event:target { background-color: #f2f2f2; }
+.cal-event:hover { background-color: var(--surface-hover, #f2f2f2); transition: all 0.2s ease-out; }
+.cal-event:target { background-color: var(--surface-hover, #f2f2f2); }
 
 .cal-event p { margin: 0.25rem 0; }
-.cal-event-when { font-size: 0.9rem; color: #555; }
+.cal-event-when { font-size: 0.9rem; color: var(--muted, #555); }
 .cal-event-title { font-size: 1.05rem; }
-.cal-event-add { font-size: 0.85rem; color: #555; }
+.cal-event-add { font-size: 0.85rem; color: var(--muted, #555); }
 
 /* Petite mention « passé » pour les évènements terminés. */
 .cal-past {
   margin-left: 0.4rem;
   padding: 0 0.3rem;
-  border: 1px solid #bbb;
+  border: 1px solid var(--border, #bbb);
   font-size: 0.75rem;
-  color: #666;
+  color: var(--muted, #666);
   text-transform: uppercase;
   letter-spacing: 0.03em;
 }
 
-.cal-empty { color: #666; font-style: italic; }
+.cal-empty { color: var(--muted, #666); font-style: italic; }
 
 /* ---- Petits écrans : la grille montre des points, la liste fait le reste ---- */
 @media (max-width: 768px) {
@@ -233,4 +233,10 @@
     font-size: 0;
   }
   .cal-month-title { min-width: 0; font-size: 1.05rem; }
+}
+
+@media (max-width: 1024px) {
+  .cal-btn, .cal-check, .cal-multi summary { min-height: 44px; box-sizing: border-box; }
+  .cal-multi summary { padding: 0.6rem 0; }
+  .cal-check input { width: 1.1rem; height: 1.1rem; }
 }
