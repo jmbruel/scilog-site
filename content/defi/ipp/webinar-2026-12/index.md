@@ -16,6 +16,7 @@ Le webinaire aura lieu le **Jeudi 10 décembre** au lieu du mercredi 9.
 - Orateur: **Romain Pascual**
 - Titre: **When Engineer(ing Model)s Disagree: Consistency as an Interoperability Problem**
 - Lien: https://visio.numerique.gouv.fr/kbq-wtjp-rpv
+- [Transparents](/assets/pdf/2026_12_10_DefiIPP.pdf)
 
 ## Résumé
 
