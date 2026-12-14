@@ -46,4 +46,5 @@ Les présentations portant sur tous les aspects du développement de systèmes e
 - Thomas Feuilletin, INRIA/IRISA Rennes, "WCET Estimation for HLS-Generated Processors"
 - Cédric Cazanove, Onera, "Decomposing Application Footprint on COTS Processor: An Experimental Approach"
 - Matthieu Rodet, Inria Rennes, "De la description d'un modèle d'inférence au code embarqué résilient : une chaine de compilation pour les systèmes intermittents"
-- Lubin Guathier, LAAS, "Optimizations and Hardware Accelerator for Transformer Deployment on FPGA"
+- Lubin Gauthier, LAAS, "Optimizations and Hardware Accelerator for Transformer Deployment on FPGA"
+- Rafael Billig Tonetto, IRISA, "From Hardware Faults to AI Failures: Accurate and Scalable Reliability Assessment Framework of DNN Accelerators"
