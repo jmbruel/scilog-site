@@ -22,7 +22,7 @@ La prochaine journée Jumeaux Numériques du GDR Scilog aura lieu à Toulouse, l
 
 **Les présentations**
 
-- [Introduction](../20261210/1-JJN_démarrage.pdf) -- Jannik Laval
+- [Introduction](../20261210/1-JJN_dem.pdf) -- Jannik Laval
 - [Le CT JNUM de la SAGIP : une communauté du génie industriel autour du jumeau numérique](../20261210/2-2026-CT-JNUM-Journee-GDR-SCILOG-v2.pdf)
 	- présenté par Sébastien Henry
 	- abstract : Créé fin 2023, le Comité Technique Jumeau Numérique (CT JNUM) de la SAGIP fédère aujourd'hui 135 membres autour d'un manifeste publié en décembre 2024. Ce manifeste structure la recherche selon trois axes : le cycle de vie du jumeau, son ingénierie et l'ingénierie système avec le jumeau. L'intervention présentera les activités du comité, la diversité des travaux de sa communauté et le Challenge national Jumeau Numérique 2026-2027. Elle mettra en avant les verrous partagés avec le génie logiciel : vérification et validation, fidélité, interopérabilité, synchronisation et architectures. Enfin, elle proposera des actions communes avec le GDR SCILOG, dans la continuité du rapprochement avec le GDR GPL inscrit dans le manifeste.	
