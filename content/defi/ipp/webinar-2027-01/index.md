@@ -11,6 +11,7 @@ categories = ["news"]
 - Horaire: **Mercredi 13 janvier 2027, 13h30-14h30 (CET)**
 - Orateur: **Raphaël Monat**
 - Titre: **Multilanguage Static Analysis of Python/C Programs with Mopsa**
+- Lien: https://visio.numerique.gouv.fr/kbq-wtjp-rpv
 
 ## Résumé
 
