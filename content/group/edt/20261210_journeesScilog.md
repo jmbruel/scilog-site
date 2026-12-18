@@ -1,11 +1,12 @@
 ---
 title: 3ème journée Jumeaux Numériques
 type: news
-date: "2026-09-18"
+date: "2026-12-10"
 draft: false
+archives: ["2026-12"]
 ---
 
-La prochaine journée Jumeaux Numériques du GDR Scilog aura lieu à Toulouse, le **10 décembre 2026** à la suite de la [journée du programme EDT](https://www.edtlab.fr/en/news/event-2026-12-09-plenary-session).
+La prochaine journée Jumeaux Numériques du {{% scilog %}} ont eu lieu à Toulouse, le **10 décembre 2026** à la suite de la [journée du programme EDT](https://www.edtlab.fr/en/news/event-2026-12-09-plenary-session).
 
 **Programme**
  
